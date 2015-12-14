@@ -1,7 +1,3 @@
-### <%= slugify(projectName) %>
-========
-> <%= description %>
-
 ### 目录说明 & turbo开发约定
 
 ```shell
@@ -81,6 +77,4 @@
         #jade的浏览器端解析脚本
         runtime.js
 
-```    
-#### Contributors
-[<%= authorName %>](<%= authorUrl %>)  
+```
