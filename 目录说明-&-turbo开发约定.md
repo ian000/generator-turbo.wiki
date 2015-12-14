@@ -1,3 +1,7 @@
+### <%= slugify(projectName) %>
+========
+> <%= description %>
+
 ### 目录说明 & turbo开发约定
 
 ```shell
@@ -29,7 +33,7 @@
         #将会编译到app/dev/js/page1.js,提供给page1.html使用
         page1.coffee
 
-      #图片文件夹 ，将被copy到app/dev/下
+      #图片文件夹 ，将被copy到app/dev/img下
       img
 
       #jade文件夹，将被编译到app/dev/html下
@@ -78,3 +82,5 @@
         runtime.js
 
 ```    
+#### Contributors
+[<%= authorName %>](<%= authorUrl %>)  
